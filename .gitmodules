@@ -1,0 +1,3 @@
+[submodule "external/monorepo"]
+	path = external/monorepo
+	url = https://github.com/dennisss/dacha.git
